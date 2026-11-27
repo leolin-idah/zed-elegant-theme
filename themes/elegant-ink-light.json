@@ -39,7 +39,7 @@
         "border.disabled": "#DDD4BB",
 
         "element.background": "#F9F4E6",
-        "element.hover": "#3B3A3614",
+        "element.hover": "#E2D8BC",
         "element.active": "#3B3A3622",
         "element.selected": "#C8D5E3",
         "element.selection_background": "#C8D5E3",
